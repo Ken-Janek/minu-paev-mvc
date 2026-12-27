@@ -1,0 +1,92 @@
+/* Kujunda kogu leht. */
+body {
+    /* Kasuta helerohelist tausta. */
+    background: #edf4ef;
+    /* Anna tekstile tumeroheline värv. */
+    color: #173d36;
+    /* Vali arvuti põhikiri ja reavahe. */
+    font: 18px/1.5 system-ui;
+/* Lõpeta lehe üldine kujundus. */
+}
+/* Kujunda ülesannete plokk. */
+main {
+    /* Piira ploki laiust. */
+    max-width: 520px;
+    /* Jäta üles ruumi ja paiguta plokk keskele. */
+    margin: 8vh auto;
+    /* Jäta sisu ümber ruumi. */
+    padding: 6%;
+    /* Kasuta valget tausta. */
+    background: white;
+    /* Ümarda nurgad. */
+    border-radius: 24px;
+/* Lõpeta ploki kujundus. */
+}
+/* Kujunda pealkiri. */
+h1 {
+    /* Eemalda väline vahe. */
+    margin: 0;
+/* Lõpeta pealkirja kujundus. */
+}
+/* Paiguta vormi ja sildi osad kõrvuti. */
+form, label {
+    /* Kasuta paindlikku rida. */
+    display: flex;
+    /* Jäta osade vahele ruumi. */
+    gap: 12px;
+/* Lõpeta ridade paigutus. */
+}
+/* Kujunda tekstiväli ja nupp. */
+#nimi, button {
+    /* Kasuta lehe kirja. */
+    font: inherit;
+    /* Lisa siseruumi. */
+    padding: 12px;
+    /* Lisa õhuke äär. */
+    border: 1px solid #b6ccc3;
+    /* Ümarda nurgad. */
+    border-radius: 10px;
+/* Lõpeta ühine kujundus. */
+}
+/* Määra tekstivälja suurus. */
+#nimi {
+    /* Luba väljal kitsal ekraanil kahaneda. */
+    min-width: 0;
+    /* Täida vaba ruum. */
+    flex: 1;
+/* Lõpeta välja kujundus. */
+}
+/* Kujunda lisamisnupp. */
+button {
+    /* Anna nupule roheline taust. */
+    background: #116454;
+    /* Näita valget teksti. */
+    color: white;
+/* Lõpeta nupu kujundus. */
+}
+/* Kujunda nimekiri. */
+ul {
+    /* Peida loetelupunktid. */
+    list-style: none;
+    /* Eemalda vasak taane. */
+    padding: 0;
+/* Lõpeta nimekirja kujundus. */
+}
+/* Kujunda ülesande silt. */
+label {
+    /* Jäta ridade vahele ruumi. */
+    padding: 16px 0;
+    /* Eralda read joonega. */
+    border-bottom: 1px solid #dae7df;
+    /* Murra pikad sõnad uuele reale. */
+    overflow-wrap: anywhere;
+/* Lõpeta sildi kujundus. */
+}
+/* Kujunda tehtud ülesanne. */
+label:has(:checked) {
+    /* Tõmba tehtud töö läbi. */
+    text-decoration: line-through;
+    /* Kasuta heledamat teksti. */
+    color: #617770;
+/* Lõpeta tehtud töö kujundus. */
+}

@@ -1,0 +1,48 @@
+<!-- Kasuta tänapäevast HTML-i. -->
+<!doctype html>
+<!-- Määra lehe keeleks eesti keel. -->
+<html lang="et">
+<!-- Alusta lehe seadistusi. -->
+<head>
+    <!-- Näita täpitähti õigesti. -->
+    <meta charset="UTF-8">
+    <!-- Sobita leht telefoni ekraaniga. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Anna brauseri vahelehele nimi. -->
+    <title>Minu päev</title>
+    <!-- Laadi lehe kujundus. -->
+    <link rel="stylesheet" href="stiil.css">
+<!-- Lõpeta seadistused. -->
+</head>
+<!-- Alusta nähtavat sisu. -->
+<body>
+    <!-- Koonda ülesanded ühte plokki. -->
+    <main>
+        <!-- Näita pealkirja. -->
+        <h1>Minu päev</h1>
+        <!-- Jäta koht tehtud ülesannete arvule. -->
+        <p id="seis"></p>
+        <!-- Alusta uue ülesande vormi. -->
+        <form>
+            <!-- Küsi ülesande nime. -->
+            <input id="nimi" aria-label="Uus ülesanne" placeholder="Uus ülesanne" required>
+            <!-- Saada vorm nupuvajutusega. -->
+            <button>Lisa</button>
+        <!-- Lõpeta vorm. -->
+        </form>
+        <!-- Jäta koht ülesannete nimekirjale. -->
+        <ul></ul>
+        <!-- Selgita andmete säilimist. -->
+        <small>Lehe värskendamisel taastuvad näidisülesanded.</small>
+    <!-- Lõpeta põhisisu. -->
+    </main>
+    <!-- Laadi ülesannete andmed ja nende muutmise funktsioonid. -->
+    <script src="model.js"></script>
+    <!-- Laadi nimekirja kuvamise funktsioon. -->
+    <script src="view.js"></script>
+    <!-- Ühenda kasutaja tegevused mudeli ja vaatega. -->
+    <script src="controller.js"></script>
+<!-- Lõpeta nähtav sisu. -->
+</body>
+<!-- Lõpeta leht. -->
+</html>
